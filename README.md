@@ -90,7 +90,3 @@ streamlit run app.py
 - CSV file integration
 - Query history
 - Automated testing
-
-## 📜 License
-
-QueryGenie is a customized adaptation of an existing MIT-licensed Text-to-SQL application. The original copyright and licence notice are retained in the LICENSE file.
